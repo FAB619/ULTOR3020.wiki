@@ -61,3 +61,5 @@
 ![](https://github.com/FAB619/ULTOR3020/blob/main/media/AssemblyBook/Ultor%20V1_%20Assembly%20guide_cropped_Page_31.png)
 ## **Step 16 - Assemble the Spool holder / Connect the Screen**
 ![](https://github.com/FAB619/ULTOR3020/blob/main/media/AssemblyBook/Ultor%20V1_%20Assembly%20guide_cropped_Page_32.png)
+![](https://github.com/FAB619/ULTOR3020/blob/main/media/AssemblyBook/Ultor%20V1_%20Assembly%20guide_cropped_Page_33.png)
+![](https://github.com/FAB619/ULTOR3020/blob/main/media/AssemblyBook/Ultor%20V1_%20Assembly%20guide_cropped_Page_34.png)
